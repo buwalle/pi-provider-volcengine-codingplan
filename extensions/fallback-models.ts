@@ -89,8 +89,8 @@ export const FALLBACK_MODELS: ProviderModelConfig[] = [
     }
   },
   {
-    "id": "doubao-seed-2-1-turbo",
-    "name": "doubao-seed-2-1-turbo",
+    "id": "kimi-k3.1-pro",
+    "name": "kimi-k3.1-pro",
     "reasoning": true,
     "input": [
       "text",
@@ -102,28 +102,7 @@ export const FALLBACK_MODELS: ProviderModelConfig[] = [
       "cacheRead": 0,
       "cacheWrite": 0
     },
-    "contextWindow": 256000,
-    "maxTokens": 256000,
-    "compat": {
-      "supportsDeveloperRole": false,
-      "maxTokensField": "max_tokens"
-    }
-  },
-  {
-    "id": "doubao-seed-2.0-lite",
-    "name": "doubao-seed-2.0-lite",
-    "reasoning": true,
-    "input": [
-      "text",
-      "image"
-    ],
-    "cost": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0,
-      "cacheWrite": 0
-    },
-    "contextWindow": 256000,
+    "contextWindow": 1024000,
     "maxTokens": 128000,
     "compat": {
       "supportsDeveloperRole": false,
@@ -133,6 +112,27 @@ export const FALLBACK_MODELS: ProviderModelConfig[] = [
   {
     "id": "deepseek-v4-1-flash",
     "name": "deepseek-v4-1-flash",
+    "reasoning": true,
+    "input": [
+      "text",
+      "image"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1024000,
+    "maxTokens": 384000,
+    "compat": {
+      "supportsDeveloperRole": false,
+      "maxTokensField": "max_tokens"
+    }
+  },
+  {
+    "id": "deepseek-v4-1-flash-economy",
+    "name": "deepseek-v4-1-flash-economy",
     "reasoning": true,
     "input": [
       "text",
@@ -290,27 +290,6 @@ export const FALLBACK_MODELS: ProviderModelConfig[] = [
     },
     "contextWindow": 256000,
     "maxTokens": 32000,
-    "compat": {
-      "supportsDeveloperRole": false,
-      "maxTokensField": "max_tokens"
-    }
-  },
-  {
-    "id": "minimax-m3",
-    "name": "minimax-m3",
-    "reasoning": true,
-    "input": [
-      "text",
-      "image"
-    ],
-    "cost": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0,
-      "cacheWrite": 0
-    },
-    "contextWindow": 512000,
-    "maxTokens": 128000,
     "compat": {
       "supportsDeveloperRole": false,
       "maxTokensField": "max_tokens"
