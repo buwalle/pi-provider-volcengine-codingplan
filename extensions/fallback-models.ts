@@ -89,6 +89,27 @@ export const FALLBACK_MODELS: ProviderModelConfig[] = [
     }
   },
   {
+    "id": "glm-5-4-261123",
+    "name": "glm-5-4-261123",
+    "reasoning": true,
+    "input": [
+      "text",
+      "image"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 128000,
+    "compat": {
+      "supportsDeveloperRole": false,
+      "maxTokensField": "max_tokens"
+    }
+  },
+  {
     "id": "kimi-k3.1-pro",
     "name": "kimi-k3.1-pro",
     "reasoning": true,

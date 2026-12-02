@@ -66,6 +66,7 @@ pi --model volcengine-plan/kimi-k2.7-code
 | `doubao-seed-2-1-pro` | 1024000 | 256000 | text, image | yes |
 | `doubao-seed-2-1-lite` | 1024000 | 256000 | text, image | yes |
 | `doubao-seed-2-0-mini` | 256000 | 128000 | text, image | yes |
+| `glm-5-4-261123` | 1048576 | 128000 | text, image | yes |
 | `kimi-k3.1-pro` | 1024000 | 128000 | text, image | yes |
 | `deepseek-v4-1-flash` | 1024000 | 384000 | text, image | yes |
 | `deepseek-v4-1-flash-economy` | 1024000 | 384000 | text, image | yes |

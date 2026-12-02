@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-12",
+  "version": "2026-12-02",
   "source": "arkcli plans model-list + models get",
   "models": [
     {
@@ -80,6 +80,27 @@
         "cacheWrite": 0
       },
       "contextWindow": 256000,
+      "maxTokens": 128000,
+      "compat": {
+        "supportsDeveloperRole": false,
+        "maxTokensField": "max_tokens"
+      }
+    },
+    {
+      "id": "glm-5-4-261123",
+      "name": "glm-5-4-261123",
+      "reasoning": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0
+      },
+      "contextWindow": 1048576,
       "maxTokens": 128000,
       "compat": {
         "supportsDeveloperRole": false,
